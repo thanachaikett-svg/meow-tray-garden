@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="th"><head><meta charset="utf-8"><title>เหมียวจัดสวนถาด</title>
-<meta name="claude:search" content="เกมเพื่อการศึกษาภาษาไทยเรื่องการเขียนแบบจัดสวนถาด ผู้เล่นลากพันธุ์ไม้และของตกแต่งวางลงบนแปลน เห็นภาพสวนไปพร้อมกัน ประกอบแผ่นแบบ A3 เลือกมาตราส่วน แล้วส่งตรวจคะแนนเต็ม 100 ภาพสีพาสเทลลายเส้นนุ่มมีแมวชาวสวน Drag and drop dish garden plan drawing game, terrarium design.">
+<meta name="claude:search" content="เกมเพื่อการศึกษาภาษาไทยเรื่องการเขียนแบบจัดสวนถาดแห้ง ผู้เล่นลากแคคตัส ไม้อวบน้ำ หิน และทรายสีวางลงบนแปลน เห็นภาพสวนไปพร้อมกัน ประกอบแผ่นแบบ A3 เลือกมาตราส่วน แล้วส่งตรวจคะแนนเต็ม 100 ภาพสีพาสเทลลายเส้นนุ่มมีแมวชาวสวน Drag and drop cactus and succulent dish garden plan drawing game, terrarium design.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#fbe3a0">
+<meta name="theme-color" content="#f8d08e">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/apple-180.png">
 <meta name="apple-mobile-web-app-title" content="จัดสวนถาด">
 <link rel="stylesheet" href="style.css"></head><body>
 <section id="home">
  <div id="poster"><svg id="posterArt" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
-  <div class="ttl"><h1>เหมียวจัดสวนถาด</h1><p>ลากต้นไม้ลงถาด เขียนแปลนให้ถูกแบบ แล้วส่งให้กรรมการเหมียวตรวจ</p></div></div>
+  <div class="ttl"><h1>เหมียวจัดสวนถาด</h1><p>สวนถาดแห้ง: ลากแคคตัส หิน และทรายลงถาด เขียนแปลน แล้วส่งให้กรรมการเหมียวตรวจ</p></div></div>
  <div class="wrap"><h2>เลือกภารกิจ</h2><div id="missions"></div>
  <div class="row"><button id="hBook">สมุดพันธุ์ไม้</button><button id="hGuide">วิธีเขียนแบบ</button><button id="hMatch">จับคู่สัญลักษณ์</button><button id="install" class="pri" hidden>ติดตั้งลงเครื่อง</button></div></div>
 </section>
@@ -18,7 +18,7 @@
  <div class="wrap">
  <div id="coach"><svg viewBox="-42 -98 84 104" aria-hidden="true" id="coachCat"></svg><p id="tip" aria-live="polite"></p></div>
  <div id="design">
-  <div class="tools"><label>ถาดกลม <select id="dia"></select></label><label>แบบ <select id="env"><option>ชื้น</option><option>แห้ง</option></select></label><span class="sp"></span><button id="undo">ย้อนกลับ</button><button id="redo">ทำซ้ำ</button><button id="sample">ดูตัวอย่าง</button><button id="clear">ล้างถาด</button><button id="book2">สมุดพันธุ์ไม้</button><button id="restart">เริ่มใหม่</button></div>
+  <div class="tools"><label>ถาดกลม <select id="dia"></select></label><label>สีถาด <select id="tray"></select></label><label>ทรายพื้น <select id="base"></select></label><span class="sp"></span><button id="undo">ย้อนกลับ</button><button id="redo">ทำซ้ำ</button><button id="sample">ดูตัวอย่าง</button><button id="clear">ล้างถาด</button><button id="book2">สมุดพันธุ์</button><button id="restart">เริ่มใหม่</button></div>
   <div id="boards">
    <figure class="paper"><figcaption>แปลน (มองจากด้านบน)</figcaption><svg id="plan" role="application" aria-label="แปลนสวนถาด ลากต้นไม้มาวางที่นี่" tabindex="0"></svg></figure>
    <div id="shelf"><div id="cats"></div><div id="items"></div></div>
@@ -28,7 +28,7 @@
   <div id="need"></div>
  </div>
  <div id="sheet" hidden>
-  <div class="form"><label>ชื่อผลงาน<input id="fName" maxlength="40" placeholder="เช่น ลำธารในป่าฝน"></label><label>ผู้เขียนแบบ / ทีม<input id="fBy" maxlength="50"></label><label class="w">แนวคิดของสวน<textarea id="fIdea" rows="2" maxlength="180" placeholder="สวนนี้เล่าเรื่องอะไร จุดเด่นอยู่ตรงไหน"></textarea></label></div>
+  <div class="form"><label>ชื่อผลงาน<input id="fName" maxlength="40" placeholder="เช่น หน้าผากลางทะเลทราย"></label><label>ผู้เขียนแบบ / ทีม<input id="fBy" maxlength="50"></label><label class="w">แนวคิดของสวน<textarea id="fIdea" rows="2" maxlength="180" placeholder="สวนนี้เล่าเรื่องอะไร จุดเด่นอยู่ตรงไหน"></textarea></label></div>
   <div class="tools"><b>มาตราส่วน</b><span id="scales"></span><span id="scaleMsg"></span></div>
   <div id="pieces"></div>
   <div class="scroll"><svg id="a3" viewBox="0 0 420 297"></svg></div>
