@@ -1,0 +1,30 @@
+# สร้างไฟล์ APK บน GitHub โดยไม่ต้องลง Android Studio
+# วิธีใช้: แท็บ Actions > สร้าง APK > Run workflow แล้วโหลดไฟล์จากหน้า Releases
+name: สร้าง APK
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 21
+      - run: npm ci
+      - run: npx cap sync android
+      - name: Build
+        run: |
+          cd android
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon
+          cp app/build/outputs/apk/debug/app-debug.apk ../meow-tray-garden.apk
+      - name: Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "apk-${{ github.run_number }}" meow-tray-garden.apk --title "APK รอบที่ ${{ github.run_number }}" --notes "ไฟล์ทดลองสำหรับติดตั้งบน Android หากเคยติดตั้งรอบก่อน ให้ถอนการติดตั้งก่อน"

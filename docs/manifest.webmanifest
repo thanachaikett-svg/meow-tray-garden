@@ -1,0 +1,19 @@
+{
+  "name": "เหมียวจัดสวนถาด",
+  "short_name": "จัดสวนถาด",
+  "description": "เกมฝึกเขียนแบบจัดสวนถาดด้วยการลากแล้ววาง",
+  "lang": "th",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#c4dca4",
+  "theme_color": "#fbe3a0",
+  "categories": ["education", "games"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

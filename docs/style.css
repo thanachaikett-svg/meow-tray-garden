@@ -1,0 +1,77 @@
+@font-face{font-family:"Mali";font-weight:500;font-display:swap;src:url(fonts/mali-thai-500-normal.woff2) format("woff2");unicode-range:U+02D7,U+0303,U+0331,U+0E01-0E5B,U+200C-200D,U+25CC}
+@font-face{font-family:"Mali";font-weight:500;font-display:swap;src:url(fonts/mali-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Mali";font-weight:600;font-display:swap;src:url(fonts/mali-thai-600-normal.woff2) format("woff2");unicode-range:U+02D7,U+0303,U+0331,U+0E01-0E5B,U+200C-200D,U+25CC}
+@font-face{font-family:"Mali";font-weight:600;font-display:swap;src:url(fonts/mali-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Mali";font-weight:700;font-display:swap;src:url(fonts/mali-thai-700-normal.woff2) format("woff2");unicode-range:U+02D7,U+0303,U+0331,U+0E01-0E5B,U+200C-200D,U+25CC}
+@font-face{font-family:"Mali";font-weight:700;font-display:swap;src:url(fonts/mali-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Noto Sans Thai Looped";font-weight:400;font-display:swap;src:url(fonts/noto-sans-thai-looped-thai-400-normal.woff2) format("woff2");unicode-range:U+02D7,U+0303,U+0331,U+0E01-0E5B,U+200C-200D,U+25CC}
+@font-face{font-family:"Noto Sans Thai Looped";font-weight:400;font-display:swap;src:url(fonts/noto-sans-thai-looped-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Noto Sans Thai Looped";font-weight:600;font-display:swap;src:url(fonts/noto-sans-thai-looped-thai-600-normal.woff2) format("woff2");unicode-range:U+02D7,U+0303,U+0331,U+0E01-0E5B,U+200C-200D,U+25CC}
+@font-face{font-family:"Noto Sans Thai Looped";font-weight:600;font-display:swap;src:url(fonts/noto-sans-thai-looped-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{color-scheme:light;--ink:#4c362c;--soft:#7a5d4f;--field:#c4dca4;--deep:#8db877;--paper:#fffaee;--line:#6a4b3d;--peach:#f7b98b;--rose:#f6cfc2;--butter:#fbe3a0;--water:#a9d8d8}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--field);color:var(--ink);font:16px/1.6 "Noto Sans Thai Looped","Sarabun",sans-serif;overflow-x:clip}
+h1,h2,h3,button,.mt b,figcaption,#tip,#clock,label,summary{font-family:Mali,"Noto Sans Thai Looped",sans-serif}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.15;margin:0;font-weight:700}h2{font-size:26px;margin:0 0 12px}h3{font-size:18px;margin:0 0 4px}p{margin:0}
+button,select,input,textarea{font-size:16px;color:var(--ink);border:2px solid var(--line);background:var(--paper);border-radius:16px;min-height:44px;padding:6px 14px}
+button{font-weight:600;cursor:pointer;box-shadow:0 3px 0 var(--line)}button:active{transform:translateY(2px);box-shadow:0 1px 0 var(--line)}button:disabled{opacity:.45;cursor:default}
+input,textarea{width:100%;font-family:inherit;border-radius:12px;display:block}
+:focus-visible{outline:3px solid #2f7f86;outline-offset:2px}
+.pri,[aria-pressed=true],[aria-current=true]{background:var(--peach)}
+.wrap{max-width:1240px;margin:auto;padding:16px max(16px,2vw) 40px}
+.row,.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.row{margin-top:20px}.sp{flex:1}
+.scroll{overflow-x:auto}
+#poster{position:relative;height:min(56vh,520px);min-height:360px;overflow:hidden;border-bottom:3px solid var(--line)}
+#posterArt{position:absolute;inset:0;width:100%;height:100%}
+.ttl{position:relative;text-align:center;padding:26px 16px 0}.ttl p{font-size:17px;margin-top:4px}
+#missions{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+#missions button{display:grid;grid-template-columns:84px 1fr;gap:12px;align-items:center;text-align:left;border-radius:22px;padding:12px;min-height:124px}
+#missions button:nth-child(3n+2){background:#fdeccb}#missions button:nth-child(3n){background:#fbe1d8}
+#missions svg{width:84px;height:92px}#missions span{display:block;font:400 15px/1.5 "Noto Sans Thai Looped",sans-serif}#missions i{font-style:normal;color:#2f666b;font-size:14px}
+header{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:10px max(16px,2vw);background:var(--butter);border-bottom:3px solid var(--line)}
+.mt{flex:1 1 200px;line-height:1.35}.mt b{font-size:20px;display:block}.mt span{font-size:14px}#clock{font-size:22px;font-weight:700;font-variant-numeric:tabular-nums}
+nav{display:flex;gap:6px}nav button{padding:6px 12px}
+#coach{display:flex;align-items:flex-end;gap:12px;margin-bottom:10px}#coachCat{width:62px;height:76px;flex:none}
+#tip{background:var(--paper);border:2px solid var(--line);border-radius:18px 18px 18px 4px;padding:8px 16px;font-weight:500;font-size:16px;margin-bottom:12px}
+label{font-weight:600;font-size:15px}select{padding:4px 8px}
+#boards{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:12px}
+figure{margin:0;border:3px solid var(--line);border-radius:22px;position:relative;overflow:hidden}
+figcaption{padding:6px 14px 0;font-weight:600;font-size:15px}
+.paper{background:var(--paper)}.scene{background:#dff0e4}
+figure svg{display:block;width:100%;height:clamp(300px,calc(100dvh - 430px),560px);user-select:none;-webkit-user-select:none}
+#plan{touch-action:none}#plan [data-id],#scene [data-id]{cursor:grab}#plan:focus-visible{outline-offset:-5px}
+#shelf{grid-column:1/-1;grid-row:2;background:#e2b98c;border:3px solid var(--line);border-radius:22px;padding:10px}
+#cats{display:flex;gap:8px;overflow-x:auto;padding:0 2px 8px}#cats button{flex:none;min-height:44px;padding:4px 14px;font-size:15px}
+#items{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;touch-action:pan-x}
+.it{flex:none;width:112px;padding:6px;border-radius:16px;box-shadow:none;cursor:grab;touch-action:pan-x;user-select:none;-webkit-user-select:none;text-align:center;line-height:1.3;font-size:14px;display:flex;flex-direction:column;align-items:center}
+.it svg{height:66px;width:92px;pointer-events:none}.it small{font:400 13px/1.3 "Noto Sans Thai Looped",sans-serif;color:var(--soft)}.it.dry{background:#fdeccb}
+#insp{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;min-height:62px;margin-top:12px;background:var(--paper);border:2px solid var(--line);border-radius:18px;padding:8px 14px}
+#insp input{width:130px;min-height:32px;padding:0;accent-color:#d77f4b;display:inline-block;vertical-align:middle}#insp svg{width:42px;height:42px}
+#need{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}#need span{background:var(--paper);border-radius:99px;padding:4px 14px;font-size:15px}#need .ok{background:#5b8f57;color:#fff}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;margin-bottom:14px}.form .w{grid-column:1/-1}
+#scales{display:flex;gap:6px;flex-wrap:wrap}#scaleMsg{flex-basis:100%;font-size:15px}
+#pieces{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}#pieces button{border-style:dashed;cursor:grab;touch-action:none}#pieces button.on{background:#d6e8c0;border-style:solid}
+#a3{width:100%;min-width:760px;display:block;border:3px solid var(--line);background:#fffdf7}
+#result{display:grid;gap:16px}
+.verdict{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center;background:var(--butter);border:3px solid var(--line);border-radius:26px;padding:18px}.verdict svg{width:150px;height:170px}.verdict b{font:700 52px/1.1 Mali,sans-serif}
+.score{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:12px}
+.sc{background:var(--paper);border-radius:18px;padding:12px 16px}.sc h3{display:flex;justify-content:space-between;gap:8px}.sc p{font-size:15px}.bar{height:12px;border-radius:9px;background:#eadfca;margin:4px 0 8px;overflow:hidden}.bar i{display:block;height:100%;background:#74ab69}
+.box{background:var(--paper);border-radius:22px;padding:16px 18px}.box input[type=range]{padding:0;accent-color:#d77f4b;max-width:340px}
+dialog{border:3px solid var(--line);border-radius:26px;background:var(--paper);color:var(--ink);width:min(1080px,94vw);max-height:90dvh;padding:20px}dialog::backdrop{background:#4c362c99}#dx{float:right}
+.book{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px;margin-top:12px}
+.bk{border:2px solid #d9c6ac;border-radius:18px;padding:10px;display:grid;grid-template-columns:96px 1fr;gap:10px;font-size:14px;line-height:1.5}.bk svg{width:96px;height:92px}.bk svg+svg{height:54px}.bk em{color:var(--soft)}
+.steps{padding-left:24px;max-width:70ch}.steps li{margin-bottom:10px}
+.match{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:14px}.match>*{border:2px solid var(--line);border-radius:18px;background:#fff;padding:8px;text-align:center;min-height:120px;box-shadow:none;font-size:14px}.match svg{width:100%;height:76px;pointer-events:none}.match .q{touch-action:none;cursor:grab;background:#fdeccb}.match .t{border-style:dashed}.match .done{background:#d6e8c0;border-style:solid}
+#ghost{position:fixed;z-index:9;pointer-events:none;width:110px;height:110px;margin:-70px 0 0 -55px}#ghost svg{width:100%;height:100%}dialog #ghost{position:fixed}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:99px;padding:8px 20px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:8;max-width:90vw}#toast.on{opacity:1}
+@media(max-width:640px){.form{grid-template-columns:1fr}.verdict{grid-template-columns:90px 1fr}.verdict svg{width:90px;height:110px}.match{gap:5px}.match>*{padding:4px;font-size:13px}nav{width:100%}nav button{flex:1;padding:6px 4px}}
+/* มือถือ: แปลน แถบปรับชิ้นที่เลือก และชั้นวาง อยู่ในจอเดียวกัน */
+@media(max-width:640px){
+ #play .wrap{padding-top:8px}header{padding-block:6px;gap:6px 10px}#mDesc{display:none}.mt{flex-basis:120px}
+ #coach{margin-bottom:6px;gap:8px;align-items:center}#coachCat{width:36px;height:42px}#tip{margin:0;padding:4px 12px;font-size:14px;line-height:1.4;min-height:48px;display:flex;align-items:center}
+ #design:not([hidden]){display:flex;flex-direction:column;gap:8px}#boards{display:contents}
+ #boards .paper{order:1}#insp{order:2;margin:0;flex-wrap:nowrap;overflow-x:auto;min-height:54px;padding:3px 10px;white-space:nowrap;font-size:14px}#insp>*{flex:none;order:6}#insp>svg{display:none}#insp>b{order:1}#insp label:has(#iS){order:2}#insp #iD{order:3}#insp #iC{order:4}#insp label:has(#iR){order:5}#insp input{width:96px}#shelf{order:3;padding:8px}#design>.tools{order:4;margin:4px 0}#boards .scene{order:5}#need{order:6;margin:0}
+ .paper figcaption{display:none}#plan{height:clamp(220px,calc(100dvh - 452px),96vw)}#scene{height:min(96vw,420px)}
+ #cats{padding-bottom:5px}.it{width:98px;padding:3px;font-size:13px}.it svg{height:48px}}
+@media(min-width:641px) and (max-height:820px){#play .wrap{padding-top:8px}#coach{margin-bottom:2px}#coachCat{width:40px;height:48px}#tip{margin-bottom:4px;padding:4px 14px}#boards{margin-top:8px}figure svg{height:clamp(220px,calc(100dvh - 400px),560px)}.it svg{height:52px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
